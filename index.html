@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpStudy - Modern Web Development Learning</title>
+    <meta name="description"
+        content="Master web development with UpStudy. Professional courses with interactive animations and unlimited learning.">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+
+<!-- ================= Body =================== -->
+
+<body>
+
+    <!-- Ultra-Modern Professional Loader -->
+    <div id="modern-loader">
+        <div class="loader-content">
+            <div class="loader-circle">
+                <svg viewBox="0 0 100 100">
+                    <circle class="bg" cx="50" cy="50" r="45"></circle>
+                    <circle class="progress" cx="50" cy="50" r="45"></circle>
+                </svg>
+                <div class="loader-percentage">0%</div>
+            </div>
+            <div class="loader-brand">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>UP<span class="highlight">STUDY</span></span>
+            </div>
+            <div class="loader-status">Initializing...</div>
+        </div>
+    </div>
+
+
+    <!-- Header / Navbar -->
+    <header id="main-header">
+        <div class="container navbar">
+            <div class="logo">
+                <a href="#home" class="logo-link">
+                    <div class="logo-box">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    UP<span class="logo-text-highlight">STUDY</span>
+                </a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <button class="mobile-close-btn" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+                    <li><a href="#home" class="active">Home <i class="fa-solid fa-chevron-down"></i></a></li>
+                    <li><a href="courses.html">Courses <i class="fa-solid fa-chevron-down"></i></a></li>
+                    <li><a href="#pages">Pages <i class="fa-solid fa-chevron-down"></i></a></li>
+                    <li><a href="#shop">Shop <i class="fa-solid fa-chevron-down"></i></a></li>
+                    <li><a href="#blog">Blog <i class="fa-solid fa-chevron-down"></i></a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="#" class="login-btn"><i class="fa-regular fa-user"></i> Login</a>
+                <button class="search-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <div class="cart-icon">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <span>0</span>
+                </div>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle navigation menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="container hero-wrapper">
+                <div class="hero-content reveal reveal-left">
+                    <div class="hero-label">
+                        <i class="fa-solid fa-graduation-cap"></i> Learn From 20,000+ Quality Courses
+                    </div>
+                    <h1>Best Platform <br> <span>Empower</span> Your Skills</h1>
+                    <p>Start your education journey for a better future. Master the latest web technologies with our
+                        expert-led programs.</p>
+                    <div class="hero-btns">
+                        <a href="#courses" class="btn primary-btn">Start Learning Now</a>
+                    </div>
+                    <div class="hero-subtext">
+                        <p><span>Start Your Education Journey,</span> For a Better Future</p>
+                    </div>
+                </div>
+                <div class="hero-image reveal reveal-right">
+                    <div class="image-box">
+                        <img src="./Pic/1st_Pic.png" alt="Student Reading">
+                        <!-- Student Count Badge -->
+                        <div class="floating-badge student-count">
+                            <div class="avatars">
+                                <img src="https://i.pravatar.cc/100?u=1" alt="User">
+                                <img src="https://i.pravatar.cc/100?u=2" alt="User">
+                                <img src="https://i.pravatar.cc/100?u=3" alt="User">
+                                <span class="more">2K+</span>
+                            </div>
+                            <div class="badge-text">
+                                <strong>100K+</strong>
+                                <span>Total Enrolled Students</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="abstract-shape shape-1"></div>
+                    <div class="abstract-shape shape-2"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Categories Section -->
+        <section id="categories">
+            <div class="container">
+                <div class="section-title reveal reveal-up">
+                    <h2>Top Categories</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="category-grid reveal reveal-zoom delay-200" id="category-list">
+                    <!-- Web Dev related things will be injected here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features">
+            <div class="container feature-grid">
+                <div class="feature-card teacher-card reveal reveal-left">
+                    <div class="feature-info">
+                        <span>Learn together with</span>
+                        <h3>Expert Teachers</h3>
+                        <p>If you've been researching exactly what skill you want.</p>
+                        <a href="courses.html" class="btn outline-btn">View All Courses</a>
+                    </div>
+                    <div class="feature-img">
+                        <img src="./Pic/expert.jfif" alt="Teacher">
+                    </div>
+                </div>
+                <div class="feature-card individual-card reveal reveal-right delay-200">
+                    <div class="feature-info">
+                        <span>Get the skills</span>
+                        <h3>For Individuals</h3>
+                        <p>If you've been researching exactly what skill you want.</p>
+                        <a href="#" class="btn primary-btn">Find Your Course</a>
+                    </div>
+                    <div class="feature-img">
+                        <img src="./Pic/1_2 (2).jfif" alt="Individual">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Courses Marquee Section -->
+        <section id="popular-courses">
+            <div class="container header-flex reveal reveal-up">
+                <div class="section-title">
+                    <h2>Popular Courses</h2>
+                </div>
+                <a href="courses.html" class="btn text-btn">View All Courses</a>
+            </div>
+
+            <div class="marquee-container reveal reveal-zoom delay-100">
+                <!-- Row 1: Right to Left -->
+                <div class="marquee-wrapper" id="marquee-row-1">
+                    <div class="marquee-content" id="course-track-1">
+                        <!-- 6 Free Courses (Tripled for loop) -->
+                        <!-- Set 1 -->
+                        <a href="https://drive.google.com/drive/folders/1f38fjQ37vuwOwY7wmHXUCmGJ-N3-YrS4"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/2D_Advance_Animation_Course.jpeg" alt="2D Advance Animation">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>𝟮𝗗 𝗔𝗻𝗶𝗺𝗮𝘁𝗶𝗼𝗻 𝗖𝗼𝘂𝗿𝘀𝗲 𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1BblpAC315BLG5D0_MbJDLqZ80ZheQ0Qd"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/Biggest_Editing_Pack.png" alt="Biggest Editing Pack">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>THE ULTIMATE EDITING PACK BUNDLE</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1kGHY_ErbDr-sAsrQKRxiKJuzNyeyIzeP"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/English_Grammer.jpeg" alt="English Grammar">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>English Grammar Mastery Course</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1yPD6XLYkwOno0G0tpPgC6WbVVBpmt77E"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/Filmora_Editing_Course.jpeg" alt="Filmora Editing">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Filmora Editing Course</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1EZDZvyKI62KnK8KZilypRe5wf-yHiseP"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/TikTok_SEO.png" alt="TikTok SEO">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>TikTok SEO</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1uKV9oNwH1c40M-mWFs7VK7_Zyw20Agol"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/Youtube_Automation.png" alt="Youtube Automation">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Youtube Automation Course</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <!-- Set 2 -->
+                        <a href="https://drive.google.com/drive/folders/1f38fjQ37vuwOwY7wmHXUCmGJ-N3-YrS4"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/2D_Advance_Animation_Course.jpeg" alt="2D Advance Animation">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>𝟮𝗗 𝗔𝗻𝗶𝗺𝗮𝘁𝗶𝗼𝗻 𝗖𝗼𝘂𝗿𝘀𝗲 𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1BblpAC315BLG5D0_MbJDLqZ80ZheQ0Qd"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/Biggest_Editing_Pack.png" alt="Biggest Editing Pack">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>THE ULTIMATE EDITING PACK BUNDLE</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1kGHY_ErbDr-sAsrQKRxiKJuzNyeyIzeP"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/English_Grammer.jpeg" alt="English Grammar">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>English Grammar Mastery Course</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1yPD6XLYkwOno0G0tpPgC6WbVVBpmt77E"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/Filmora_Editing_Course.jpeg" alt="Filmora Editing">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Filmora Editing Course</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1EZDZvyKI62KnK8KZilypRe5wf-yHiseP"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/TikTok_SEO.png" alt="TikTok SEO">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>TikTok SEO</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1uKV9oNwH1c40M-mWFs7VK7_Zyw20Agol"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/Youtube_Automation.png" alt="Youtube Automation">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Youtube Automation Course</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <!-- Set 3 -->
+                        <a href="https://drive.google.com/drive/folders/1f38fjQ37vuwOwY7wmHXUCmGJ-N3-YrS4"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/2D_Advance_Animation_Course.jpeg" alt="2D Advance Animation">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>𝟮𝗗 𝗔𝗻𝗶𝗺𝗮𝘁𝗶𝗼𝗻 𝗖𝗼𝘂𝗿𝘀𝗲 𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1BblpAC315BLG5D0_MbJDLqZ80ZheQ0Qd"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/Biggest_Editing_Pack.png" alt="Biggest Editing Pack">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>THE ULTIMATE EDITING PACK BUNDLE</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1kGHY_ErbDr-sAsrQKRxiKJuzNyeyIzeP"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/English_Grammer.jpeg" alt="English Grammar">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>English Grammar Mastery Course</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1yPD6XLYkwOno0G0tpPgC6WbVVBpmt77E"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/Filmora_Editing_Course.jpeg" alt="Filmora Editing">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Filmora Editing Course</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1EZDZvyKI62KnK8KZilypRe5wf-yHiseP"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/TikTok_SEO.png" alt="TikTok SEO">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>TikTok SEO</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1uKV9oNwH1c40M-mWFs7VK7_Zyw20Agol"
+                            target="_blank" rel="noopener noreferrer" class="course-card">
+                            <div class="course-img">
+                                <img src="./Pic/Free/Youtube_Automation.png" alt="Youtube Automation">
+                                <div class="course-tag">Free</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Youtube Automation Course</h4>
+                                <div class="course-price-action"><span class="price free">Free</span><button
+                                        class="buy-btn free-buy">Enroll now</button></div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Row 2: Right to Left (offset) -->
+                <div class="marquee-wrapper" id="marquee-row-2">
+                    <div class="marquee-content" id="course-track-2">
+                        <!-- 30 Paid Courses (15 unique images x2) -->
+                        <!-- First Set of 15 -->
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('C# Basic to Advance', false)">
+                            <div class="course-img"><img src="./Pic/Paid/C%23_Basic_to_Advance.jpeg" alt="C# Course">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>C# Basic to Advance</h4>
+                                <div class="course-price-action"><span class="price">$3</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Cyber-Sec Hacking Course', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Cyber-Sec_Hacking_Course.png"
+                                    alt="Cyber Security">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Cyber-Sec Hacking Course</h4>
+                                <div class="course-price-action"><span class="price">$10</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Cyber Security Master', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Cyber-Security_Master__Basic_to_Advance.jpeg"
+                                    alt="Cyber Master">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Cyber Security Master</h4>
+                                <div class="course-price-action"><span class="price">$10</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Ethical Hacking Mastery', false)">
+                            <div class="course-img"><img src="./Pic/Paid/CyberSecruty_Ethical_Hacking.png"
+                                    alt="Ethical Hacking">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Ethical Hacking Mastery</h4>
+                                <div class="course-price-action"><span class="price">$10</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Delta FULL Project', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Delta_FULL.png" alt="Delta Project">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Delta FULL Project</h4>
+                                <div class="course-price-action"><span class="price">$10</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Digital Marketing Course', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Digital_Marketing_Course.jpeg"
+                                    alt="Digital Marketing">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Digital Marketing Course</h4>
+                                <div class="course-price-action"><span class="price">$5</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Mobile App Development', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Full_Stack_Mobile_Application_Development.jpeg"
+                                    alt="Mobile App">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Mobile Application Development</h4>
+                                <div class="course-price-action"><span class="price">$10</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Kali Linux Mastery', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Kali.png" alt="Kali Linux">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Kali Linux Mastery</h4>
+                                <div class="course-price-action"><span class="price">$5</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Master MS Office', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Master_MS_Office.jpeg" alt="MS Office">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Master MS Office</h4>
+                                <div class="course-price-action"><span class="price">$5</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Mobile Design Mastery', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Mobile_Design_Mastery.jpeg"
+                                    alt="Mobile Design">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Mobile Design Mastery</h4>
+                                <div class="course-price-action"><span class="price">$6</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Python 37 Masterclass', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Python 37.png" alt="Python 37">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Python 37 Masterclass</h4>
+                                <div class="course-price-action"><span class="price">$5</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Python Course Full', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Python_Course.png" alt="Python Course">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Python Course Full</h4>
+                                <div class="course-price-action"><span class="price">$5</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Shopify Mastery', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Shopify.jpeg" alt="Shopify">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Shopify Mastery</h4>
+                                <div class="course-price-action"><span class="price">$3</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('TikTok Automation Batch', false)">
+                            <div class="course-img"><img src="./Pic/Paid/TikTok_Automation_batch_19.png"
+                                    alt="TikTok Automation">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>TikTok Automation Batch</h4>
+                                <div class="course-price-action"><span class="price">$3</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Web Hacking Pro', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Web_Hacking.png" alt="Web Hacking">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Web Hacking Pro</h4>
+                                <div class="course-price-action"><span class="price">$6</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+
+                        <!-- Second Set of 15 (Repeating) -->
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('C# Basic to Advance', false)">
+                            <div class="course-img"><img src="./Pic/Paid/C%23_Basic_to_Advance.jpeg" alt="C# Course">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>C# Basic to Advance</h4>
+                                <div class="course-price-action"><span class="price">$3</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Cyber-Sec Hacking Course', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Cyber-Sec_Hacking_Course.png"
+                                    alt="Cyber Security">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Cyber-Sec Hacking Course</h4>
+                                <div class="course-price-action"><span class="price">$10</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Cyber Security Master', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Cyber-Security_Master__Basic_to_Advance.jpeg"
+                                    alt="Cyber Master">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Cyber Security Master</h4>
+                                <div class="course-price-action"><span class="price">$10</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Ethical Hacking Mastery', false)">
+                            <div class="course-img"><img src="./Pic/Paid/CyberSecruty_Ethical_Hacking.png"
+                                    alt="Ethical Hacking">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Ethical Hacking Mastery</h4>
+                                <div class="course-price-action"><span class="price">$10</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Delta FULL Project', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Delta_FULL.png" alt="Delta Project">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Delta FULL Project</h4>
+                                <div class="course-price-action"><span class="price">$10</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Digital Marketing Course', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Digital_Marketing_Course.jpeg"
+                                    alt="Digital Marketing">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Digital Marketing Course</h4>
+                                <div class="course-price-action"><span class="price">$5</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Mobile App Development', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Full_Stack_Mobile_Application_Development.jpeg"
+                                    alt="Mobile App">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Mobile Application Development</h4>
+                                <div class="course-price-action"><span class="price">$10</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Kali Linux Mastery', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Kali.png" alt="Kali Linux">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Kali Linux Mastery</h4>
+                                <div class="course-price-action"><span class="price">$5</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Master MS Office', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Master_MS_Office.jpeg" alt="MS Office">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Master MS Office</h4>
+                                <div class="course-price-action"><span class="price">$5</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Mobile Design Mastery', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Mobile_Design_Mastery.jpeg"
+                                    alt="Mobile Design">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Mobile Design Mastery</h4>
+                                <div class="course-price-action"><span class="price">$6</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Python 37 Masterclass', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Python 37.png" alt="Python 37">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Python 37 Masterclass</h4>
+                                <div class="course-price-action"><span class="price">$5</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Python Course Full', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Python_Course.png" alt="Python Course">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Python Course Full</h4>
+                                <div class="course-price-action"><span class="price">$5</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Shopify Mastery', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Shopify.jpeg" alt="Shopify">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Shopify Mastery</h4>
+                                <div class="course-price-action"><span class="price">$3</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('TikTok Automation Batch', false)">
+                            <div class="course-img"><img src="./Pic/Paid/TikTok_Automation_batch_19.png"
+                                    alt="TikTok Automation">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>TikTok Automation Batch</h4>
+                                <div class="course-price-action"><span class="price">$3</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                        <a href="javascript:void(0)" class="course-card"
+                            onclick="handleBuyClick('Web Hacking Pro', false)">
+                            <div class="course-img"><img src="./Pic/Paid/Web_Hacking.png" alt="Web Hacking">
+                                <div class="course-tag">Paid</div>
+                            </div>
+                            <div class="course-info">
+                                <h4>Web Hacking Pro</h4>
+                                <div class="course-price-action"><span class="price">$6</span><button
+                                        class="buy-btn paid-buy">Buy Now</button></div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+        </section>
+
+        <!-- Pages / About Section -->
+        <section id="pages">
+            <div class="container alternate-layout">
+                <div class="section-title reveal reveal-up">
+                    <h2>Our Pages</h2>
+                </div>
+                <div class="pages-grid">
+                    <div class="page-card reveal reveal-up delay-100">
+                        <i class="fa-solid fa-users-viewfinder"></i>
+                        <h4>About Us</h4>
+                        <p>Learn more about our mission and expert team.</p>
+                    </div>
+                    <div class="page-card">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <h4>FAQ</h4>
+                        <p>Find answers to common questions about our courses.</p>
+                    </div>
+                    <div class="page-card">
+                        <i class="fa-solid fa-file-contract"></i>
+                        <h4>Terms of Service</h4>
+                        <p>Review our professional guidelines and policies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shop Section -->
+        <section id="shop">
+            <div class="container text-center">
+                <div class="section-title">
+                    <h2>UpStudy Shop</h2>
+                    <p>Get exclusive study materials and equipment.</p>
+                </div>
+                <div class="empty-state">
+                    <div class="spinner-slow"><i class="fa-solid fa-cart-flatbed-suitcases"></i></div>
+                    <h3>Shop is Coming Soon!</h3>
+                    <p>We are currently curating the best web dev gear for you. Stay tuned!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog">
+            <div class="container">
+                <div class="section-title reveal reveal-up">
+                    <h2>Latest from Blog</h2>
+                </div>
+                <div class="blog-grid">
+                    <article class="blog-post reveal reveal-left delay-100">
+                        <div class="post-img"><img
+                                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2072&auto=format&fit=crop"
+                                alt="Blog"></div>
+                        <div class="post-info">
+                            <span>April 14, 2026</span>
+                            <h4>The Future of Web Development</h4>
+                            <a href="#" class="text-btn">Read More</a>
+                        </div>
+                    </article>
+                    <article class="blog-post">
+                        <div class="post-img"><img
+                                src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070&auto=format&fit=crop"
+                                alt="Blog"></div>
+                        <div class="post-info">
+                            <span>April 10, 2026</span>
+                            <h4>Mastering Javascript in 30 Days</h4>
+                            <a href="#" class="text-btn">Read More</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="container contact-wrapper">
+                <div class="section-title reveal reveal-up">
+                    <h2>Contact Us</h2>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info reveal reveal-left">
+                        <h3>Get in Touch</h3>
+                        <p>Have questions? Reach out to our team at any time.</p>
+                        <ul class="contact-list">
+                            <li><i class="fa-solid fa-location-dot"></i> 123 Education Street, Tech City</li>
+                            <li><i class="fa-solid fa-envelope"></i> legendsohail313@gmail.com</li>
+                            <li><i class="fa-solid fa-phone"></i> +923099938363</li>
+                        </ul>
+                    </div>
+                    <form class="contact-form">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn primary-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="main-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 UpStudy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Purchase Modal -->
+    <div id="purchase-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="close-modal" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header">
+                <div class="modal-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                <h2>Secure Purchase</h2>
+                <p>You are interested in: <span id="modal-course-title">Course Name</span></p>
+            </div>
+            <div class="purchase-options">
+                <a href="#" id="buy-email-btn" class="purchase-option-btn email-opt">
+                    <div class="opt-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="opt-text">
+                        <strong>Buy via Email</strong>
+                        <span>Send a direct purchase request via Email</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </a>
+
+                <a href="#" id="buy-whatsapp-btn" class="purchase-option-btn whatsapp-opt" target="_blank"
+                    rel="noopener noreferrer">
+                    <div class="opt-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div class="opt-text">
+                        <strong>Chat on WhatsApp</strong>
+                        <span>Instant contact with instructor</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </a>
+
+                <div class="purchase-option-btn disabled">
+                    <div class="opt-icon"><i class="fa-solid fa-credit-card"></i></div>
+                    <div class="opt-text">
+                        <strong>Other Methods</strong>
+                        <span>Bank Transfer & Global Payments</span>
+                    </div>
+                    <span>Coming Soon</span>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <p><i class="fa-solid fa-shield-halved"></i> 100% Secure & Professional Transaction</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Professional Notification System -->
+    <div id="toast-wrapper"></div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
